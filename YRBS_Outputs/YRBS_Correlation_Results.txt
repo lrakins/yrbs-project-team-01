@@ -1,0 +1,58 @@
+TEAM 01 | 2025 YRBS | Q8 vs Q13
+Unweighted exploratory analysis (not survey-design-adjusted)
+==================================================================
+
+OVERALL
+---------------------------------------------
+All students | n = 10,409
+   Pearson r = +0.1734 (p < 0.0001); Spearman rho = +0.1590
+
+SEX
+---------------------------------------------
+Female | n = 5,087
+   Pearson r = +0.1230 (p < 0.0001); Spearman rho = +0.1350
+Male | n = 5,284
+   Pearson r = +0.2162 (p < 0.0001); Spearman rho = +0.1847
+
+AGE
+---------------------------------------------
+12 or younger | n = 11
+   Pearson r = +0.7622 (p 0.0064); Spearman rho = +0.6930
+13 | n = 6
+   Pearson r = -0.2000 (p 0.7040); Spearman rho = -0.2000
+14 | n = 1,278
+   Pearson r = +0.1439 (p < 0.0001); Spearman rho = +0.1245
+15 | n = 2,793
+   Pearson r = +0.1536 (p < 0.0001); Spearman rho = +0.1536
+16 | n = 2,709
+   Pearson r = +0.1811 (p < 0.0001); Spearman rho = +0.1587
+17 | n = 2,410
+   Pearson r = +0.1747 (p < 0.0001); Spearman rho = +0.1906
+18 or older | n = 1,177
+   Pearson r = +0.1860 (p < 0.0001); Spearman rho = +0.1418
+
+AGE COMPARISON
+---------------------------------------------
+16 or younger | n = 6,797
+   Pearson r = +0.1723 (p < 0.0001); Spearman rho = +0.1532
+17 or older | n = 3,587
+   Pearson r = +0.1797 (p < 0.0001); Spearman rho = +0.1733
+
+GRADE
+---------------------------------------------
+9th grade | n = 3,002
+   Pearson r = +0.1577 (p < 0.0001); Spearman rho = +0.1509
+10th grade | n = 2,667
+   Pearson r = +0.1782 (p < 0.0001); Spearman rho = +0.1712
+11th grade | n = 2,544
+   Pearson r = +0.1834 (p < 0.0001); Spearman rho = +0.1684
+12th grade | n = 2,159
+   Pearson r = +0.1438 (p < 0.0001); Spearman rho = +0.1222
+Other/ungraded | n = 19
+   Pearson r = +0.6592 (p 0.0021); Spearman rho = +0.7371
+
+INTERPRETATION
+Positive r means higher Q8 response codes tend to
+accompany higher Q13 response codes. Correlation is not causation.
+Since response options are ordinal, Spearman rho is a useful check.
+Ordinary p-values ignore YRBS weights, strata and clusters.
